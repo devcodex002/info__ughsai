@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meow.space — ughsai</title>
+<meta name="description" content="Личное цифровое пространство ughsai: чёрные коты, музыка и ссылки.">
+<meta name="theme-color" content="#080808">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Meow.space — ughsai">
+<meta property="og:description" content="Little black cat wandering through the internet.">
+<link rel="icon" href="img/avatar.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<button class="gate" id="gate" type="button">
+ <span class="ava"><img src="img/image-1.png" alt=""></span>
+ <strong>ughsai</strong>
+ <span data-i="enter"></span>
+</button>
+<svg hidden>
+ <symbol id="cat" viewBox="-1 -1 14 13" shape-rendering="crispEdges">
+  <path class="fur" d="M1 0h2v1h1v1h4V1h1V0h2v10h-1v1H2v-1H1z"/>
+  <path class="eye" d="M3 4h2v2H3zm4 0h2v2H7z"/><path class="nose" d="M5 7h2v1H5z"/>
+ </symbol>
+ <symbol id="c-sleep" viewBox="-1 -1 16 12" shape-rendering="crispEdges"><path class="acc" d="M10 0h1.02v1.02h-1.02zM11 0h1.02v1.02h-1.02zM12 0h1.02v1.02h-1.02zM11 1h1.02v1.02h-1.02zM10 2h1.02v1.02h-1.02zM11 2h1.02v1.02h-1.02zM12 2h1.02v1.02h-1.02z"/><path class="rim" d="M1 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM0 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM0 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM8 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM10 4h1.02v1.02h-1.02zM11 4h1.02v1.02h-1.02zM0 5h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02zM12 5h1.02v1.02h-1.02zM0 6h1.02v1.02h-1.02zM13 6h1.02v1.02h-1.02zM0 7h1.02v1.02h-1.02zM13 7h1.02v1.02h-1.02zM0 8h1.02v1.02h-1.02zM13 8h1.02v1.02h-1.02zM1 9h1.02v1.02h-1.02zM12 9h1.02v1.02h-1.02zM2 10h1.02v1.02h-1.02zM3 10h1.02v1.02h-1.02zM4 10h1.02v1.02h-1.02zM5 10h1.02v1.02h-1.02zM6 10h1.02v1.02h-1.02zM7 10h1.02v1.02h-1.02zM8 10h1.02v1.02h-1.02zM9 10h1.02v1.02h-1.02zM10 10h1.02v1.02h-1.02zM11 10h1.02v1.02h-1.02z"/><path class="fur2" d="M1 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM1 4h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM5 4h1.02v1.02h-1.02zM1 5h1.02v1.02h-1.02zM2 5h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02zM4 5h1.02v1.02h-1.02zM5 5h1.02v1.02h-1.02zM8 5h1.02v1.02h-1.02zM9 5h1.02v1.02h-1.02zM10 5h1.02v1.02h-1.02zM11 5h1.02v1.02h-1.02zM1 6h1.02v1.02h-1.02zM4 6h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM7 6h1.02v1.02h-1.02zM8 6h1.02v1.02h-1.02zM9 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM11 6h1.02v1.02h-1.02zM12 6h1.02v1.02h-1.02zM1 7h1.02v1.02h-1.02zM2 7h1.02v1.02h-1.02zM3 7h1.02v1.02h-1.02zM5 7h1.02v1.02h-1.02zM6 7h1.02v1.02h-1.02zM7 7h1.02v1.02h-1.02zM8 7h1.02v1.02h-1.02zM9 7h1.02v1.02h-1.02zM10 7h1.02v1.02h-1.02zM11 7h1.02v1.02h-1.02zM12 7h1.02v1.02h-1.02zM1 8h1.02v1.02h-1.02zM2 8h1.02v1.02h-1.02zM3 8h1.02v1.02h-1.02zM4 8h1.02v1.02h-1.02zM5 8h1.02v1.02h-1.02zM6 8h1.02v1.02h-1.02zM7 8h1.02v1.02h-1.02zM8 8h1.02v1.02h-1.02zM9 8h1.02v1.02h-1.02zM10 8h1.02v1.02h-1.02zM11 8h1.02v1.02h-1.02zM12 8h1.02v1.02h-1.02zM2 9h1.02v1.02h-1.02zM3 9h1.02v1.02h-1.02zM4 9h1.02v1.02h-1.02zM5 9h1.02v1.02h-1.02zM6 9h1.02v1.02h-1.02zM7 9h1.02v1.02h-1.02zM8 9h1.02v1.02h-1.02zM9 9h1.02v1.02h-1.02zM10 9h1.02v1.02h-1.02zM11 9h1.02v1.02h-1.02z"/><path class="lid" d="M2 6h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM5 6h1.02v1.02h-1.02z"/><path class="nose" d="M4 7h1.02v1.02h-1.02z"/></symbol>
+ <symbol id="c-music" viewBox="-1 -1 15 13" shape-rendering="crispEdges"><path class="acc" d="M3 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM6 0h1.02v1.02h-1.02zM7 0h1.02v1.02h-1.02zM8 0h1.02v1.02h-1.02zM9 0h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM10 1h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM10 2h1.02v1.02h-1.02zM1 4h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM10 4h1.02v1.02h-1.02zM11 4h1.02v1.02h-1.02zM1 5h1.02v1.02h-1.02zM2 5h1.02v1.02h-1.02zM10 5h1.02v1.02h-1.02zM11 5h1.02v1.02h-1.02zM1 6h1.02v1.02h-1.02zM2 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM11 6h1.02v1.02h-1.02z"/><path class="rim" d="M3 1h1.02v1.02h-1.02zM9 1h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM8 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM7 3h1.02v1.02h-1.02zM11 3h1.02v1.02h-1.02zM2 7h1.02v1.02h-1.02zM10 7h1.02v1.02h-1.02zM3 8h1.02v1.02h-1.02zM9 8h1.02v1.02h-1.02zM2 9h1.02v1.02h-1.02zM10 9h1.02v1.02h-1.02zM2 10h1.02v1.02h-1.02zM5 10h1.02v1.02h-1.02zM7 10h1.02v1.02h-1.02zM10 10h1.02v1.02h-1.02zM3 11h1.02v1.02h-1.02zM4 11h1.02v1.02h-1.02zM6 11h1.02v1.02h-1.02zM8 11h1.02v1.02h-1.02zM9 11h1.02v1.02h-1.02z"/><path class="fur2" d="M3 2h1.02v1.02h-1.02zM9 2h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM8 3h1.02v1.02h-1.02zM9 3h1.02v1.02h-1.02zM10 3h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM5 4h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM7 4h1.02v1.02h-1.02zM8 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM9 5h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM4 6h1.02v1.02h-1.02zM5 6h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM7 6h1.02v1.02h-1.02zM8 6h1.02v1.02h-1.02zM9 6h1.02v1.02h-1.02zM3 7h1.02v1.02h-1.02zM4 7h1.02v1.02h-1.02zM5 7h1.02v1.02h-1.02zM7 7h1.02v1.02h-1.02zM8 7h1.02v1.02h-1.02zM9 7h1.02v1.02h-1.02zM4 8h1.02v1.02h-1.02zM5 8h1.02v1.02h-1.02zM6 8h1.02v1.02h-1.02zM7 8h1.02v1.02h-1.02zM8 8h1.02v1.02h-1.02zM3 9h1.02v1.02h-1.02zM4 9h1.02v1.02h-1.02zM5 9h1.02v1.02h-1.02zM6 9h1.02v1.02h-1.02zM7 9h1.02v1.02h-1.02zM8 9h1.02v1.02h-1.02zM9 9h1.02v1.02h-1.02zM3 10h1.02v1.02h-1.02zM4 10h1.02v1.02h-1.02zM6 10h1.02v1.02h-1.02zM8 10h1.02v1.02h-1.02zM9 10h1.02v1.02h-1.02z"/><path class="eye" d="M4 5h1.02v1.02h-1.02zM5 5h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02zM8 5h1.02v1.02h-1.02z"/><path class="nose" d="M6 7h1.02v1.02h-1.02z"/></symbol>
+ <symbol id="c-watch" viewBox="-1 -1 15 14" shape-rendering="crispEdges"><path class="acc" d="M9 0h1.02v1.02h-1.02zM10 0h1.02v1.02h-1.02zM8 1h1.02v1.02h-1.02zM9 1h1.02v1.02h-1.02zM8 2h1.02v1.02h-1.02zM9 2h1.02v1.02h-1.02zM9 3h1.02v1.02h-1.02zM10 3h1.02v1.02h-1.02z"/><path class="rim" d="M0 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM-1 3h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM7 3h1.02v1.02h-1.02zM-1 4h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM7 4h1.02v1.02h-1.02zM-1 5h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02zM-1 6h1.02v1.02h-1.02zM7 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM11 6h1.02v1.02h-1.02zM-1 7h1.02v1.02h-1.02zM7 7h1.02v1.02h-1.02zM9 7h1.02v1.02h-1.02zM12 7h1.02v1.02h-1.02zM-1 8h1.02v1.02h-1.02zM7 8h1.02v1.02h-1.02zM10 8h1.02v1.02h-1.02zM12 8h1.02v1.02h-1.02zM0 9h1.02v1.02h-1.02zM6 9h1.02v1.02h-1.02zM7 9h1.02v1.02h-1.02zM8 9h1.02v1.02h-1.02zM9 9h1.02v1.02h-1.02zM10 9h1.02v1.02h-1.02zM12 9h1.02v1.02h-1.02zM0 10h1.02v1.02h-1.02zM10 10h1.02v1.02h-1.02zM12 10h1.02v1.02h-1.02zM0 11h1.02v1.02h-1.02zM3 11h1.02v1.02h-1.02zM5 11h1.02v1.02h-1.02zM12 11h1.02v1.02h-1.02zM1 12h1.02v1.02h-1.02zM2 12h1.02v1.02h-1.02zM4 12h1.02v1.02h-1.02zM6 12h1.02v1.02h-1.02zM7 12h1.02v1.02h-1.02zM8 12h1.02v1.02h-1.02zM9 12h1.02v1.02h-1.02zM10 12h1.02v1.02h-1.02zM11 12h1.02v1.02h-1.02z"/><path class="fur2" d="M0 3h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM0 4h1.02v1.02h-1.02zM1 4h1.02v1.02h-1.02zM5 4h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM0 5h1.02v1.02h-1.02zM1 5h1.02v1.02h-1.02zM2 5h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02zM4 5h1.02v1.02h-1.02zM5 5h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM0 6h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM0 7h1.02v1.02h-1.02zM3 7h1.02v1.02h-1.02zM6 7h1.02v1.02h-1.02zM10 7h1.02v1.02h-1.02zM11 7h1.02v1.02h-1.02zM0 8h1.02v1.02h-1.02zM1 8h1.02v1.02h-1.02zM2 8h1.02v1.02h-1.02zM4 8h1.02v1.02h-1.02zM5 8h1.02v1.02h-1.02zM6 8h1.02v1.02h-1.02zM11 8h1.02v1.02h-1.02zM1 9h1.02v1.02h-1.02zM2 9h1.02v1.02h-1.02zM3 9h1.02v1.02h-1.02zM4 9h1.02v1.02h-1.02zM5 9h1.02v1.02h-1.02zM11 9h1.02v1.02h-1.02zM1 10h1.02v1.02h-1.02zM2 10h1.02v1.02h-1.02zM3 10h1.02v1.02h-1.02zM4 10h1.02v1.02h-1.02zM5 10h1.02v1.02h-1.02zM6 10h1.02v1.02h-1.02zM7 10h1.02v1.02h-1.02zM8 10h1.02v1.02h-1.02zM9 10h1.02v1.02h-1.02zM11 10h1.02v1.02h-1.02zM1 11h1.02v1.02h-1.02zM2 11h1.02v1.02h-1.02zM4 11h1.02v1.02h-1.02zM6 11h1.02v1.02h-1.02zM7 11h1.02v1.02h-1.02zM8 11h1.02v1.02h-1.02zM9 11h1.02v1.02h-1.02zM10 11h1.02v1.02h-1.02zM11 11h1.02v1.02h-1.02z"/><path class="eye" d="M1 6h1.02v1.02h-1.02zM2 6h1.02v1.02h-1.02zM4 6h1.02v1.02h-1.02zM5 6h1.02v1.02h-1.02zM1 7h1.02v1.02h-1.02zM4 7h1.02v1.02h-1.02z"/><path class="wht" d="M2 7h1.02v1.02h-1.02zM5 7h1.02v1.02h-1.02z"/><path class="nose" d="M3 8h1.02v1.02h-1.02z"/></symbol>
+ <symbol id="c-bow" viewBox="-1 -1 15 12" shape-rendering="crispEdges"><path class="rim" d="M1 -1h1.02v1.02h-1.02zM0 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM9 2h1.02v1.02h-1.02zM0 3h1.02v1.02h-1.02zM10 3h1.02v1.02h-1.02zM-1 4h1.02v1.02h-1.02zM11 4h1.02v1.02h-1.02zM-1 5h1.02v1.02h-1.02zM11 5h1.02v1.02h-1.02zM-1 6h1.02v1.02h-1.02zM11 6h1.02v1.02h-1.02zM0 7h1.02v1.02h-1.02zM10 7h1.02v1.02h-1.02zM1 8h1.02v1.02h-1.02zM9 8h1.02v1.02h-1.02zM2 9h1.02v1.02h-1.02zM5 9h1.02v1.02h-1.02zM8 9h1.02v1.02h-1.02zM3 10h1.02v1.02h-1.02zM4 10h1.02v1.02h-1.02zM6 10h1.02v1.02h-1.02zM7 10h1.02v1.02h-1.02z"/><path class="fur2" d="M1 0h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM7 3h1.02v1.02h-1.02zM8 3h1.02v1.02h-1.02zM9 3h1.02v1.02h-1.02zM0 4h1.02v1.02h-1.02zM1 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM5 4h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM10 4h1.02v1.02h-1.02zM0 5h1.02v1.02h-1.02zM1 5h1.02v1.02h-1.02zM4 5h1.02v1.02h-1.02zM5 5h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM9 5h1.02v1.02h-1.02zM10 5h1.02v1.02h-1.02zM0 6h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM4 6h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM7 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM1 7h1.02v1.02h-1.02zM2 7h1.02v1.02h-1.02zM3 7h1.02v1.02h-1.02zM4 7h1.02v1.02h-1.02zM6 7h1.02v1.02h-1.02zM7 7h1.02v1.02h-1.02zM8 7h1.02v1.02h-1.02zM9 7h1.02v1.02h-1.02zM2 8h1.02v1.02h-1.02zM3 8h1.02v1.02h-1.02zM4 8h1.02v1.02h-1.02zM5 8h1.02v1.02h-1.02zM6 8h1.02v1.02h-1.02zM7 8h1.02v1.02h-1.02zM8 8h1.02v1.02h-1.02zM3 9h1.02v1.02h-1.02zM4 9h1.02v1.02h-1.02zM6 9h1.02v1.02h-1.02zM7 9h1.02v1.02h-1.02z"/><path class="pink" d="M7 0h1.02v1.02h-1.02zM8 0h1.02v1.02h-1.02zM10 0h1.02v1.02h-1.02zM11 0h1.02v1.02h-1.02zM8 1h1.02v1.02h-1.02zM9 1h1.02v1.02h-1.02zM10 1h1.02v1.02h-1.02zM7 2h1.02v1.02h-1.02zM8 2h1.02v1.02h-1.02zM10 2h1.02v1.02h-1.02zM11 2h1.02v1.02h-1.02zM1 6h1.02v1.02h-1.02zM2 6h1.02v1.02h-1.02zM8 6h1.02v1.02h-1.02zM9 6h1.02v1.02h-1.02z"/><path class="eye" d="M2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM7 4h1.02v1.02h-1.02zM8 4h1.02v1.02h-1.02zM2 5h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02z"/><path class="wht" d="M3 5h1.02v1.02h-1.02zM8 5h1.02v1.02h-1.02zM5 7h1.02v1.02h-1.02z"/><path class="nose" d="M5 6h1.02v1.02h-1.02z"/></symbol>
+ <symbol id="c-loaf" viewBox="-1 -1 15 10" shape-rendering="crispEdges"><path class="rim" d="M1 -1h1.02v1.02h-1.02zM6 -1h1.02v1.02h-1.02zM0 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM7 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM7 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM7 2h1.02v1.02h-1.02zM8 2h1.02v1.02h-1.02zM9 2h1.02v1.02h-1.02zM10 2h1.02v1.02h-1.02zM0 3h1.02v1.02h-1.02zM11 3h1.02v1.02h-1.02zM0 4h1.02v1.02h-1.02zM12 4h1.02v1.02h-1.02zM0 5h1.02v1.02h-1.02zM13 5h1.02v1.02h-1.02zM0 6h1.02v1.02h-1.02zM13 6h1.02v1.02h-1.02zM1 7h1.02v1.02h-1.02zM12 7h1.02v1.02h-1.02zM4 8h1.02v1.02h-1.02zM5 8h1.02v1.02h-1.02zM6 8h1.02v1.02h-1.02zM7 8h1.02v1.02h-1.02zM10 8h1.02v1.02h-1.02zM11 8h1.02v1.02h-1.02z"/><path class="fur2" d="M1 0h1.02v1.02h-1.02zM6 0h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM7 3h1.02v1.02h-1.02zM8 3h1.02v1.02h-1.02zM9 3h1.02v1.02h-1.02zM10 3h1.02v1.02h-1.02zM1 4h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM5 4h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM7 4h1.02v1.02h-1.02zM8 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM10 4h1.02v1.02h-1.02zM11 4h1.02v1.02h-1.02zM1 5h1.02v1.02h-1.02zM2 5h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02zM4 5h1.02v1.02h-1.02zM5 5h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02zM8 5h1.02v1.02h-1.02zM9 5h1.02v1.02h-1.02zM10 5h1.02v1.02h-1.02zM11 5h1.02v1.02h-1.02zM12 5h1.02v1.02h-1.02zM1 6h1.02v1.02h-1.02zM2 6h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM4 6h1.02v1.02h-1.02zM5 6h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM7 6h1.02v1.02h-1.02zM8 6h1.02v1.02h-1.02zM9 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM11 6h1.02v1.02h-1.02zM12 6h1.02v1.02h-1.02zM4 7h1.02v1.02h-1.02zM5 7h1.02v1.02h-1.02zM6 7h1.02v1.02h-1.02zM7 7h1.02v1.02h-1.02zM10 7h1.02v1.02h-1.02zM11 7h1.02v1.02h-1.02z"/><path class="eye" d="M2 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02z"/><path class="nose" d="M3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02z"/><path class="wht" d="M2 7h1.02v1.02h-1.02zM3 7h1.02v1.02h-1.02zM8 7h1.02v1.02h-1.02zM9 7h1.02v1.02h-1.02z"/></symbol>
+ <symbol id="c-tux" viewBox="-1 -1 15 12" shape-rendering="crispEdges"><path class="rim" d="M2 -1h1.02v1.02h-1.02zM8 -1h1.02v1.02h-1.02zM1 0h1.02v1.02h-1.02zM3 0h1.02v1.02h-1.02zM7 0h1.02v1.02h-1.02zM9 0h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM9 1h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM9 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM9 3h1.02v1.02h-1.02zM1 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM2 5h1.02v1.02h-1.02zM8 5h1.02v1.02h-1.02zM11 5h1.02v1.02h-1.02zM1 6h1.02v1.02h-1.02zM9 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM12 6h1.02v1.02h-1.02zM1 7h1.02v1.02h-1.02zM9 7h1.02v1.02h-1.02zM10 7h1.02v1.02h-1.02zM12 7h1.02v1.02h-1.02zM1 8h1.02v1.02h-1.02zM9 8h1.02v1.02h-1.02zM12 8h1.02v1.02h-1.02zM11 9h1.02v1.02h-1.02zM4 10h1.02v1.02h-1.02zM5 10h1.02v1.02h-1.02zM6 10h1.02v1.02h-1.02zM9 10h1.02v1.02h-1.02zM10 10h1.02v1.02h-1.02z"/><path class="fur2" d="M2 0h1.02v1.02h-1.02zM8 0h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM7 1h1.02v1.02h-1.02zM8 1h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM7 2h1.02v1.02h-1.02zM8 2h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM8 3h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM7 4h1.02v1.02h-1.02zM8 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02zM2 6h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM7 6h1.02v1.02h-1.02zM8 6h1.02v1.02h-1.02zM11 6h1.02v1.02h-1.02zM2 7h1.02v1.02h-1.02zM3 7h1.02v1.02h-1.02zM7 7h1.02v1.02h-1.02zM8 7h1.02v1.02h-1.02zM11 7h1.02v1.02h-1.02zM2 8h1.02v1.02h-1.02zM3 8h1.02v1.02h-1.02zM7 8h1.02v1.02h-1.02zM8 8h1.02v1.02h-1.02zM10 8h1.02v1.02h-1.02zM11 8h1.02v1.02h-1.02zM4 9h1.02v1.02h-1.02zM5 9h1.02v1.02h-1.02zM6 9h1.02v1.02h-1.02zM9 9h1.02v1.02h-1.02zM10 9h1.02v1.02h-1.02z"/><path class="eye" d="M3 3h1.02v1.02h-1.02zM7 3h1.02v1.02h-1.02z"/><path class="wht" d="M4 4h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM4 5h1.02v1.02h-1.02zM5 5h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM4 6h1.02v1.02h-1.02zM5 6h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM4 7h1.02v1.02h-1.02zM5 7h1.02v1.02h-1.02zM6 7h1.02v1.02h-1.02zM4 8h1.02v1.02h-1.02zM5 8h1.02v1.02h-1.02zM6 8h1.02v1.02h-1.02zM2 9h1.02v1.02h-1.02zM3 9h1.02v1.02h-1.02zM7 9h1.02v1.02h-1.02zM8 9h1.02v1.02h-1.02z"/><path class="nose" d="M5 4h1.02v1.02h-1.02z"/></symbol>
+</svg>
+
+<header class="top">
+ <a class="logo" href="./"><svg><use href="#cat"/></svg>Meow.space</a>
+ <span class="online" id="online"></span>
+ <button class="lang" id="lang" type="button"><b data-l="ru">RU</b><b data-l="en">EN</b></button>
+</header>
+
+<main class="bento">
+ <section class="card profile">
+  <span class="tag" data-i="digital"></span>
+  <div class="ava">
+   <svg aria-hidden="true"><use href="#cat"/></svg>
+   <img id="avatar" src="img/image-1.png" alt="ughsai" onerror="this.remove()">
+  </div>
+  <h1>ughsai<i aria-hidden="true">✦</i></h1>
+  <p data-i="tagline"></p>
+  <span class="mono" data-i="activity"></span>
+ </section>
+
+ <section class="card about">
+  <h2 data-i="aboutT"></h2>
+  <p class="lead" data-i="about"></p>
+  <ul class="chips" id="chips"></ul>
+ </section>
+
+ <section class="card music">
+  <h2 data-i="musicT"></h2>
+  <div class="track">
+   <div class="cover" id="cover"><svg aria-hidden="true"><use href="#c-music"/></svg></div>
+   <div class="meta"><strong id="title"></strong><span id="artist"></span></div>
+   <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <input type="range" id="seek" min="0" max="100" value="0" disabled>
+  <div class="times mono"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+  <button class="play" id="play" type="button" disabled>▶</button>
+  <p class="mono note" id="note" role="status"></p>
+  <audio id="audio" preload="auto" loop></audio>
+ </section>
+
+ <section class="card mini"><h2 data-i="statusT"></h2><p data-i="status"></p></section>
+ <section class="card mini"><h2 data-i="moodT"></h2><p data-i="mood"></p></section>
+ <section class="card fav"><h2 data-i="favT"></h2><p data-i="fav"></p></section>
+
+ <section class="card corner">
+  <h2 data-i="catT"></h2>
+  <div class="shelf">
+   <button type="button" class="pet" aria-label="Meow"><svg><use href="#c-loaf"/></svg></button>
+   <button type="button" class="pet" aria-label="Meow"><svg><use href="#c-tux"/></svg></button>
+   <button type="button" class="pet" aria-label="Meow"><svg><use href="#c-bow"/></svg></button>
+  </div>
+ </section>
+
+ <section class="card digital">
+  <h2 data-i="spaceT"></h2><p data-i="space"></p>
+  <span class="mono" id="views"></span>
+ </section>
+</main>
+<section class="more"><h2 data-i="intT"></h2><div class="row"><article class="card"><b class="ic" aria-hidden="true">☾</b><h3 data-i="i1T"></h3><p data-i="i1"></p></article><article class="card"><b class="ic" aria-hidden="true">♫</b><h3 data-i="i2T"></h3><p data-i="i2"></p></article><article class="card"><b class="ic" aria-hidden="true">✦</b><h3 data-i="i3T"></h3><p data-i="i3"></p></article><article class="card"><b class="ic" aria-hidden="true">♡</b><h3 data-i="i4T"></h3><p data-i="i4"></p></article></div></section>
+<section class="more"><h2 data-i="dayT"></h2><ol class="card day"><li data-i="d1"></li><li data-i="d2"></li><li data-i="d3"></li><li data-i="d4"></li></ol></section>
+<section class="more"><h2 data-i="galT"></h2><div class="row"><figure class="card"><svg aria-hidden="true"><use href="#c-sleep"/></svg><figcaption data-i="c1"></figcaption></figure><figure class="card"><svg aria-hidden="true"><use href="#c-music"/></svg><figcaption data-i="c2"></figcaption></figure><figure class="card"><svg aria-hidden="true"><use href="#c-watch"/></svg><figcaption data-i="c3"></figcaption></figure><figure class="card"><svg aria-hidden="true"><use href="#c-bow"/></svg><figcaption data-i="c4"></figcaption></figure></div></section>
+<section class="more card contact" id="contact">
+ <svg aria-hidden="true"><use href="#c-tux"/></svg>
+ <h2 data-i="conT"></h2><p data-i="con"></p>
+ <div class="btns">
+  <a class="link" href="https://t.me/ughsai" target="_blank" rel="noopener"><span><b>Telegram</b><small>@ughsai</small></span><em data-i="open"></em></a>
+  <button class="link discord" type="button"><span><b>Discord</b><small>lolnps</small></span><em data-i="copy"></em></button>
+ </div>
+</section>
+
+<footer class="mono">✧ 00.000° N, 00.000° E — somewhere on the internet ✧</footer>
+<div class="toast" id="toast" role="status"></div>
+<svg class="cursor" id="cursor" aria-hidden="true"><use href="#cat"/></svg>
+<script src="js/script.js"></script>
+</body>
+</html>
